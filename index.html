@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07111f;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            padding: 20px;
+            text-align: center;
+            background: #0d1b2a;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h2 {
+            color: #00d9ff;
+        }
+
+        /* HOME */
+        .home {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .foto {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #00d9ff;
+            object-fit: cover;
+            margin-bottom: 25px;
+        }
+
+        .home h1 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .home h1 span {
+            color: #00d9ff;
+        }
+
+        .home p {
+            color: #aab7c4;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            background: #00d9ff;
+            color: #001018;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* SECTION */
+        section {
+            padding: 70px 20px;
+        }
+
+        .judul {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .judul h2 {
+            color: #00d9ff;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .judul p {
+            color: #8998a8;
+        }
+
+        /* TENTANG */
+        .tentang {
+            background: #0d1b2a;
+        }
+
+        .card {
+            background: #13263a;
+            padding: 25px;
+            border-radius: 18px;
+            line-height: 1.8;
+            color: #c8d3dd;
+            text-align: center;
+        }
+
+        /* SKILL */
+        .skill {
+            background: #13263a;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 15px;
+        }
+
+        .skill h3 {
+            color: #00d9ff;
+            margin-bottom: 8px;
+        }
+
+        .skill p {
+            color: #aab7c4;
+        }
+
+        /* PROJECT */
+        .project {
+            background: #13263a;
+            padding: 22px;
+            margin-bottom: 18px;
+            border-radius: 18px;
+        }
+
+        .project h3 {
+            color: #00d9ff;
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: #aab7c4;
+            line-height: 1.6;
+        }
+
+        /* KONTAK */
+        .kontak {
+            text-align: center;
+            background: #0d1b2a;
+        }
+
+        .kontak p {
+            color: #c8d3dd;
+            margin-bottom: 25px;
+        }
+
+        .whatsapp {
+            background: #20c76a;
+            color: white;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #030914;
+            color: #718096;
+            font-size: 14px;
+        }
+
+        /* ANIMASI */
+        .home > * {
+            animation: muncul 1s ease;
+        }
+
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Portfolio Saya</h2>
+    </header>
+
+    <!-- HOME -->
+    <section class="home">
+
+        <img
+            class="foto"
+            src="https://i.pravatar.cc/300"
+            alt="Foto Profil"
+        >
+
+        <h1>Halo, Saya <span>Nama Kamu</span> 👋</h1>
+
+        <p>
+            Selamat datang di website portfolio saya.
+            <br>
+            Saya sedang belajar coding dan membuat website.
+        </p>
+
+        <a href="#project" class="btn">
+            🚀 Lihat Project
+        </a>
+
+    </section>
+
+    <!-- TENTANG -->
+    <section class="tentang">
+
+        <div class="judul">
+            <h2>Tentang Saya</h2>
+            <p>Kenalan dengan saya</p>
+        </div>
+
+        <div class="card">
+            <p>
+                Halo! Saya <b>Nama Kamu</b>.
+                Saya sedang belajar HTML, CSS, dan JavaScript
+                menggunakan HP.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- SKILL -->
+    <section>
+
+        <div class="judul">
+            <h2>Skill Saya</h2>
+            <p>Yang sedang saya pelajari</p>
+        </div>
+
+        <div class="skill">
+            <h3>🌐 HTML</h3>
+            <p>Membuat struktur website.</p>
+        </div>
+
+        <div class="skill">
+            <h3>🎨 CSS</h3>
+            <p>Membuat tampilan website menjadi menarik.</p>
+        </div>
+
+        <div class="skill">
+            <h3>⚡ JavaScript</h3>
+            <p>Membuat website menjadi interaktif.</p>
+        </div>
+
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project">
+
+        <div class="judul">
+            <h2>Project Saya</h2>
+            <p>Beberapa project saya</p>
+        </div>
+
+        <div class="project">
+            <h3>🌐 Website Portfolio</h3>
+            <p>
+                Website portfolio pribadi yang dibuat
+                menggunakan HTML dan CSS.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🛒 Website Toko</h3>
+            <p>
+                Konsep website toko online sederhana
+                untuk menjual produk.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🎮 Mini Game</h3>
+            <p>
+                Game sederhana yang dibuat menggunakan
+                JavaScript.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak">
+
+        <div class="judul">
+            <h2>Hubungi Saya</h2>
+            <p>Silakan hubungi saya</p>
+        </div>
+
+        <p>📧 emailkamu@gmail.com</p>
+
+        <a
+            class="btn whatsapp"
+            href="https://wa.me/628123456789"
+        >
+            💬 WhatsApp
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 Nama Kamu ❤️
+    </footer>
+
+</body>
+</html><section class="contact">
+    <h2>Kontak</h2>
+    <p>Hubungi saya melalui:</p>
+
+    <p>
+        📱 WhatsApp:
+        <a href="https://wa.me/6285692903201">
+            085692903201
+        </a>
+    </p>
+
+    <p>
+        📧 Email:
+        <a href="mailto:wikinurrahman2128@gmail.com">
+            wikinurrahman2128@gmail.com
+        </a>
+    </p>
+
+<h1>Halo, Saya <span>Wikinur Rahman 👋</span></h1>
